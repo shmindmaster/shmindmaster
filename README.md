@@ -19,6 +19,8 @@ I put AI agents into production: evals before release, a person approving the ri
 | [agent-eval-playbook](https://github.com/shmindmaster/fakeplane/tree/main/packages/agent-eval-playbook) | How production agents get judged: an eval playbook plus a runnable, zero-dependency golden-set harness (completion vs success, release gates). | `python harness/run_evals.py examples/` |
 | [heatlot](https://github.com/shmindmaster/heatlot) | Worked example: AI reads supplier certificates, deterministic rules decide, every field cited. | `npx heatlot demo` |
 
+[Watch the Fakeplane demo](https://www.youtube.com/watch?v=-hzok6oQ2zE): synthetic support scenarios exercise duplicate webhooks, a committed timeout, and an over-limit refund. [Source and scenarios](https://github.com/shmindmaster/fakeplane).
+
 Together they form an agent-reliability stack. Screen untrusted documents (subtext-scan), make side effects happen at most once (replyonce), test against stateful fakes before release (fakeplane), judge releases on measured gates (agent-eval-playbook), and keep every coding agent's configuration in sync (agenthub).
 
 #### Research
